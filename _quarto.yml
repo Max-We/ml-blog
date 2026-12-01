@@ -1,11 +1,13 @@
 project:
   type: website
+  resources:
+    - CNAME
 
 website:
   title: "MW"
   favicon: images/favicon.png
   image: images/banner.png
-  site-url: https://maximilian-weichart.de
+  site-url: https://maximilian-weich.art
   open-graph: true
   twitter-card: true
   navbar:
